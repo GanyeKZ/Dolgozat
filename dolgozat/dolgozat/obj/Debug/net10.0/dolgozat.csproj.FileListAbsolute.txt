@@ -1,0 +1,15 @@
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\bin\Debug\net10.0\dolgozat.exe
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\bin\Debug\net10.0\dolgozat.deps.json
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\bin\Debug\net10.0\dolgozat.runtimeconfig.json
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\bin\Debug\net10.0\dolgozat.dll
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\bin\Debug\net10.0\dolgozat.pdb
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.AssemblyInfoInputs.cache
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.AssemblyInfo.cs
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.csproj.CoreCompileInputs.cache
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.dll
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\refint\dolgozat.dll
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.pdb
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.genruntimeconfig.cache
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\ref\dolgozat.dll
+C:\Users\kovacs.zoltan2\Desktop\dolgozat\dolgozat\obj\Debug\net10.0\dolgozat.csproj.Up2Date
